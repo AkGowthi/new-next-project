@@ -1,0 +1,16 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/contact/page": "/contact",
+  "/favicon.ico/route": "/favicon.ico",
+  "/page": "/",
+  "/pricing/page": "/pricing",
+  "/pricing/starter/page": "/pricing/starter",
+  "/privacy-policy/page": "/privacy-policy",
+  "/request-demo/page": "/request-demo",
+  "/solutions/gts/page": "/solutions/gts",
+  "/solutions/ims/page": "/solutions/ims",
+  "/solutions/page": "/solutions",
+  "/solutions/tams/page": "/solutions/tams",
+  "/solutions/vims/page": "/solutions/vims",
+  "/terms-and-conditions/page": "/terms-and-conditions"
+}

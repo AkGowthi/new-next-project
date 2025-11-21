@@ -1,0 +1,16 @@
+{
+  "pages": {
+    "/pricing/page": [
+      "static/chunks/ff1a16fafef87110.js",
+      "static/chunks/7dd66bdf8a7e5707.js",
+      "static/chunks/d5b15ec918e77f85.css",
+      "static/chunks/e838612e53a1567a.js",
+      "static/chunks/6dc9178cd86eadda.js",
+      "static/chunks/2e175d805581124f.js",
+      "static/chunks/ea7ab0dba7b47d7c.js",
+      "static/chunks/7880f8283a6f3daf.js",
+      "static/chunks/8082ab48faca5ea1.js",
+      "static/chunks/turbopack-a97b8400675932cb.js"
+    ]
+  }
+}
