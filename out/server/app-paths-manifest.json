@@ -1,16 +1,1 @@
-{
-  "/_not-found/page": "app/_not-found/page.js",
-  "/about/page": "app/about/page.js",
-  "/book-free-demo/page": "app/book-free-demo/page.js",
-  "/contact/page": "app/contact/page.js",
-  "/favicon.ico/route": "app/favicon.ico/route.js",
-  "/new-pricing/page": "app/new-pricing/page.js",
-  "/page": "app/page.js",
-  "/pricing/page": "app/pricing/page.js",
-  "/solutions/gts/page": "app/solutions/gts/page.js",
-  "/solutions/ims/page": "app/solutions/ims/page.js",
-  "/solutions/page": "app/solutions/page.js",
-  "/solutions/tams/page": "app/solutions/tams/page.js",
-  "/solutions/vims/page": "app/solutions/vims/page.js",
-  "/thank-you/page": "app/thank-you/page.js"
-}
+{}
